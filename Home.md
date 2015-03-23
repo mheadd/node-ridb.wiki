@@ -1,1 +1,1 @@
-Welcome to the node-ridb wiki!
+* [Organizations](/Organizations) - RIDB organizations are the federal agencies that provide RIDB data.
